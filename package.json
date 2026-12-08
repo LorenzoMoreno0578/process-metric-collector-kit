@@ -1,6 +1,6 @@
 {
   "name": "process-metric-collector-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Emits process memory and CPU usage events at regular intervals.",
   "type": "module",
   "main": "src/index.js",
